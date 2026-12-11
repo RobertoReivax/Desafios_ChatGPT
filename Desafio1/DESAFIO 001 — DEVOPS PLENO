@@ -1,0 +1,68 @@
+DESAFIO 001 — DEVOPS PLENO
+INC-001
+Prioridade P2
+Docker + Linux
+
+Incidente: Container de aplicação reiniciando constantemente em produção
+CENTRAL DE SERVIÇOS — TI
+
+Solicitante: Equipe de Desenvolvimento
+
+Ambiente: Produção — AWS EC2 / Linux
+
+Serviço afetado: API de pedidos
+
+Impacto: Usuários estão recebendo erros HTTP 502 ao tentar consultar pedidos.
+
+Descrição do incidente:
+
+A equipe de desenvolvimento informou que a API de pedidos está apresentando instabilidade desde a última implantação.
+
+Ao verificar o ambiente, foi identificado que o container da aplicação está reiniciando constantemente.
+
+A equipe de desenvolvimento afirma que nenhuma alteração no código foi realizada e solicita apoio do time DevOps para identificar a causa e normalizar o serviço.
+
+EVIDÊNCIAS INICIAIS
+- Container: orders-api
+- Imagem: orders-api:v1.4
+- Status: Restarting
+- Servidor: EC2 Linux
+- Docker Engine: instalado e operacional.
+
+Sua missão
+Você recebeu esse incidente e precisa investigar e resolver o problema.
+
+O que esperamos de você:
+1. Acessar o ambiente Linux e investigar o container.
+2. Identificar por que ele está reiniciando.
+3. Analisar os logs e o estado do container.
+4. Identificar a causa raiz.
+5. Aplicar a correção necessária.
+6. Validar que a aplicação voltou a funcionar.
+7. Documentar o procedimento realizado.
+Critérios de aceite
+- [ ] Causa raiz identificada.
+- [ ] Container funcionando sem reinicializações inesperadas.
+- [ ] Aplicação respondendo corretamente.
+- [ ] Evidências da resolução documentadas.
+- [ ] Causa e solução registradas no ticket.
+Entrega para o GitHub
+Crie um arquivo:
+
+INC-001-container-restarting.txt
+
+Sugestão de estrutura:
+TICKET: INC-001
+
+1. DESCRIÇÃO DO INCIDENTE
+
+2. INVESTIGAÇÃO
+Comandos utilizados e resultados.
+
+3. CAUSA RAIZ
+
+4. SOLUÇÃO APLICADA
+
+5. VALIDAÇÃO
+
+6. CONCLUSÃO

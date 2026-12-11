@@ -1,0 +1,22 @@
+name: "Criando Desafios"
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "Checkout Repository"
+        uses: actions/checkout@v3
+
+      - name: "No momento, simulando a criação de desafios"
+        run: |
+          echo "Simulando a criação de desafios..."
+          sleep 5
+          echo "Desafios criados com sucesso!"
+
+      
